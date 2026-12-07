@@ -83,6 +83,14 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-
   margin: 0 0 .5rem;
 }
 .intro .role { font-size: 1.1rem; color: var(--muted); margin: 0 0 1.75rem; }
+.intro-head { display: flex; align-items: center; justify-content: space-between; gap: 2rem; margin-bottom: 1.75rem; }
+.intro-head .role { margin-bottom: 0; }
+.portrait {
+  width: 9rem; height: 9rem; flex: none;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 0 1px var(--rule), 0 6px 20px -8px rgba(0, 0, 0, .25);
+}
 .intro p { margin: 0 0 1rem; max-width: 40rem; }
 .links { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; margin: 1.5rem 0 0; padding: 0; list-style: none; font-size: .95rem; }
 .links a { display: inline-flex; align-items: center; gap: .4rem; }
@@ -171,6 +179,8 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   body { font-size: 1rem; }
   .intro { padding: 2.5rem 0 2rem; }
   .nav .brand { display: none; }
+  .intro-head { flex-direction: column-reverse; align-items: flex-start; gap: 1.25rem; }
+  .portrait { width: 6.5rem; height: 6.5rem; }
   .nav .wrap { justify-content: flex-start; }
   .entries > li { grid-template-columns: 1fr; }
   .entries .when { padding: 0; font-size: .8rem; }
@@ -180,6 +190,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 /* ---------- Print ---------- */
 @media print {
   .nav, .skip, summary { display: none; }
+  .portrait { width: 2.5cm; height: 2.5cm; box-shadow: none; }
   details > * { display: block; }
   body { background: #fff; color: #000; font-size: 10.5pt; }
   a { color: #000; }
