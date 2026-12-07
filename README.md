@@ -18,6 +18,7 @@ Plain HTML and CSS: no framework, no build step, no trackers, no external fonts.
 
 1. Edit `index.html`. Each item is one `<li>` in a list. Copy an existing one and change the text and links.
 2. Commit and push to `main`. The site updates within a minute or two.
+3. If you changed `style.css`, also change the `?v=...` date after `style.css` in `index.html` and `404.html`, so browsers load the new styles instead of an old saved copy.
 
 To preview locally, open `index.html` in a browser.
 
